@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAGINA WEB</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Betsabe Morales — Sports Training &amp; Performance</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cormorant Garamond & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --cream: #EFE8DD;
+      --cream-soft: #F5EFE6;
+      --charcoal: #111111;
+      --gold: #B69B78;
+      --gold-dark: #9E825E;
+      --muted: #5C544B;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--cream);
+      color: var(--charcoal);
+      overflow-x: hidden;
+    }
+
+    .font-serif-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .animate-spin-slow {
+      animation: spinSlow 24s linear infinite;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translate(-50%, 10px);
+      }
+      to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+      }
+    }
+
+    .toast-enter {
+      animation: fadeInUp 0.25s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="bg-[#EFE8DD] text-[#111111] antialiased selection:bg-[#B69B78]/30 selection:text-[#111111]">
+
+  <!-- 1. TOP BAR & HERO -->
+  <header class="w-full bg-[#EFE8DD] pt-6 pb-16 sm:pb-24 px-6 sm:px-10 lg:px-16 relative overflow-hidden">
+    <div class="max-w-[1280px] mx-auto">
+
+      <nav class="flex items-center justify-between text-[0.68rem] sm:text-xs font-medium uppercase tracking-[0.22em] text-[#5C544B] pb-4 border-b border-[#111111]/10" aria-label="Navegación superior">
+        <span>Sports Training &amp; Performance</span>
+        <div class="flex items-center gap-6">
+          <a href="#proyectos" class="hidden sm:inline hover:text-[#9E825E] transition-colors">Proyectos</a>
+          <a href="#servicios" class="hidden sm:inline hover:text-[#9E825E] transition-colors">Servicios</a>
+          <a href="#contacto" class="hidden sm:inline hover:text-[#9E825E] transition-colors">Contacto</a>
+          <span class="text-[#9E825E] font-semibold tracking-[0.18em]">✦ 2027</span>
+        </div>
+      </nav>
+
+      <div class="mt-6 sm:mt-8 mb-8 sm:mb-12 text-center select-none">
+        <h1 class="font-serif-editorial font-normal uppercase text-[#111111] tracking-[-0.04em] leading-[0.82] text-[clamp(3.9rem,16.5vw,13.5rem)]">
+          PORTAFOLIO
+        </h1>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-end">
+
+        <div class="lg:col-span-5 flex flex-col justify-between space-y-6 pb-2">
+          <div>
+            <p class="text-[0.7rem] font-semibold uppercase tracking-[0.26em] text-[#9E825E] mb-2">
+              Coach &amp; Specialist
+            </p>
+            <h2 class="font-serif-editorial text-4xl sm:text-5xl font-medium uppercase leading-[0.95] tracking-[0.01em] text-[#111111]">
+              Sports Training<br />Performance
+            </h2>
+            <div class="w-12 h-px bg-[#B69B78] my-6" aria-hidden="true"></div>
+            <p class="text-sm sm:text-[0.95rem] leading-relaxed text-[#5C544B] max-w-md font-light">
+              Diseño programas de entrenamiento, nutrición y rendimiento deportivo basados en estrategia, disciplina y resultados medibles.
+            </p>
+          </div>
+
+          <div class="pt-4">
+            <div class="flex items-center gap-4">
+              <div class="w-20 h-20 sm:w-24 sm:h-24 shrink-0 overflow-hidden rounded-full border-2 border-[#B69B78]/70 bg-[#1A1816] shadow-md">
+                <img
+                  src="WhatsApp Image 2026-12-20 at 3.15.36 PM.jpeg"
+                  alt="Betsabe Morales"
+                  class="w-full h-full object-cover object-[50%_24%] scale-125"
+                  onerror="this.onerror=null;this.src='https://placehold.co/200x200/181615/B69B78?text=BM';"
+                />
+              </div>
+              <p class="font-serif-editorial text-5xl sm:text-6xl font-medium uppercase leading-[0.92] tracking-[0.02em] text-[#9E825E]">
+                Betsabe<br />Morales
+              </p>
+            </div>
+
+            <div class="mt-6 flex flex-wrap items-center gap-3">
+              <a href="#proyectos" class="inline-flex items-center gap-2 rounded-full bg-[#111111] px-6 py-3 text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-[#EFE8DD] hover:bg-[#9E825E] transition-colors">
+                Ver Proyectos
+                <span aria-hidden="true">→</span>
+              </a>
+              <a
+                href="https://wa.me/TU_NUMERO_WHATSAPP?text=Hola%20Betsabe%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20preguntar%20por%20el%20programa."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 rounded-full border border-[#111111]/30 px-6 py-3 text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-[#111111] hover:border-[#9E825E] hover:text-[#9E825E] transition-colors"
+              >
+                Contacto
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 relative flex justify-center lg:justify-end">
+          <div class="relative w-full max-w-[460px] lg:max-w-[500px]">
+            <div class="aspect-[4/5] w-full overflow-hidden rounded-[2px] border border-[#111111]/15 bg-[#1A1816] shadow-[0_24px_60px_rgba(17,17,17,0.14)]">
+              <img
+                src="WhatsApp Image 2026-12-20 at 3.15.36 PM.jpeg"
+                alt="Retrato editorial de Betsabe Morales"
+                class="w-full h-full object-cover object-[50%_22%] transition-transform duration-700 hover:scale-105"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x1000/181615/B69B78?text=BETSABE+MORALES%0ASPORTS+PERFORMANCE';"
+              />
+            </div>
+
+            <div class="hidden sm:flex items-center justify-center w-28 h-28 md:w-32 md:h-32 absolute -left-10 bottom-10 rounded-full bg-[#EFE8DD]/95 border border-[#B69B78]/60 shadow-lg backdrop-blur-sm">
+              <svg viewBox="0 0 120 120" class="w-full h-full animate-spin-slow">
+                <defs>
+                  <path id="badgeCircle" d="M 60, 60 m -42, 0 a 42,42 0 1,1 84,0 a 42,42 0 1,1 -84,0" />
+                </defs>
+                <text fill="#9E825E" font-size="8.2" font-weight="600" letter-spacing="2.2" font-family="Inter, sans-serif">
+                  <textPath href="#badgeCircle">
+                    SPORTS TRAINING • PERFORMANCE •
+                  </textPath>
+                </text>
+              </svg>
+              <span class="absolute font-serif-editorial text-2xl font-semibold text-[#111111]">BM</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. PROYECTOS DESTACADOS -->
+  <section id="proyectos" class="w-full bg-[#111111] text-[#EFE8DD] py-20 sm:py-24 px-6 sm:px-10 lg:px-16">
+    <div class="max-w-[1280px] mx-auto">
+
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 mb-10 border-b border-[#EFE8DD]/15">
+        <div class="flex items-center gap-3">
+          <span class="text-[#B69B78] text-xs" aria-hidden="true">✦</span>
+          <h2 class="text-xs sm:text-[0.8rem] font-semibold uppercase tracking-[0.26em] text-[#EFE8DD]">
+            Proyectos Destacados
+          </h2>
+        </div>
+        <button
+          type="button"
+          onclick="showToast('Mostrando los 5 proyectos de Betsabe Morales')"
+          class="inline-flex items-center gap-2 text-[0.72rem] font-medium uppercase tracking-[0.2em] text-[#B69B78] hover:text-[#EFE8DD] transition-colors self-start sm:self-auto cursor-pointer"
+        >
+          Ver Todos
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+
+        <!-- 01: RAFABELLE CLINIC -->
+        <button type="button" onclick="openProjectModal('rafabelle')" class="group text-left flex flex-col cursor-pointer focus:outline-none">
+          <div class="relative aspect-[3/4] w-full overflow-hidden border border-[#EFE8DD]/15 bg-[#1A1816] transition-colors duration-300 group-hover:border-[#B69B78]">
+            <img
+              src="WhatsApp Image 2026-12-20 at 3.15.36 PM (1).jpeg"
+              alt="Rafabelle Clinic — Fitness, wellness y coaching"
+              class="w-full h-full object-cover object-[65%_30%] transition-transform duration-700 group-hover:scale-105"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x800/1A1816/B69B78?text=RAFABELLE+CLINIC';"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#111111]/85 via-[#111111]/15 to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between">
+              <span class="font-serif-editorial text-2xl font-medium tracking-wide text-[#EFE8DD]">01</span>
+              <span class="rounded-full border border-[#EFE8DD]/40 px-3 py-1 text-[0.65rem] uppercase tracking-[0.18em] text-[#EFE8DD] group-hover:bg-[#B69B78] group-hover:border-[#B69B78] group-hover:text-[#111111] transition-colors">
+                Explorar →
+              </span>
+            </div>
+          </div>
+          <div class="pt-4">
+            <h3 class="font-serif-editorial text-xl font-medium uppercase tracking-[0.06em] text-[#EFE8DD] group-hover:text-[#B69B78] transition-colors">
+              Rafabelle Clinic
+            </h3>
+            <p class="mt-1 text-[0.68rem] uppercase tracking-[0.18em] text-[#B69B78]/90">
+              Fitness • Wellness
+            </p>
+          </div>
+        </button>
+
+        <!-- 02: RETO 30 DIAS -->
+        <button type="button" onclick="openProjectModal('reto30')" class="group text-left flex flex-col cursor-pointer focus:outline-none">
+          <div class="relative aspect-[3/4] w-full overflow-hidden border border-[#EFE8DD]/15 bg-[#1A1816] transition-colors duration-300 group-hover:border-[#B69B78]">
+            <img
+              src="WhatsApp Image 2026-12-20 at 3.15.36 PM (2).jpeg"
+              alt="Reto 30 Días — Estilo de vida y hábitos"
+              class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x800/1A1816/B69B78?text=RETO+30+DIAS';"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#111111]/85 via-[#111111]/15 to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between">
+              <span class="font-serif-editorial text-2xl font-medium tracking-wide text-[#EFE8DD]">02</span>
+              <span class="rounded-full border border-[#EFE8DD]/40 px-3 py-1 text-[0.65rem] uppercase tracking-[0.18em] text-[#EFE8DD] group-hover:bg-[#B69B78] group-hover:border-[#B69B78] group-hover:text-[#111111] transition-colors">
+                Explorar →
+              </span>
+            </div>
+          </div>
+          <div class="pt-4">
+            <h3 class="font-serif-editorial text-xl font-medium uppercase tracking-[0.06em] text-[#EFE8DD] group-hover:text-[#B69B78] transition-colors">
+              Reto 30 Días
+            </h3>
+            <p class="mt-1 text-[0.68rem] uppercase tracking-[0.18em] text-[#B69B78]/90">
+              Estilo de Vida • Hábitos
+            </p>
+          </div>
+        </button>
+
+        <!-- 03: SIN SPOILERS -->
+        <button type="button" onclick="openProjectModal('spoilers')" class="group text-left flex flex-col cursor-pointer focus:outline-none">
+          <div class="relative aspect-[3/4] w-full overflow-hidden border border-[#EFE8DD]/15 bg-[#1A1816] transition-colors duration-300 group-hover:border-[#B69B78]">
+            <img
+              src="WhatsApp Image 2026-12-20 at 3.15.36 PM (4).jpeg"
+              alt="Sin Spoilers — Canal de YouTube"
+              class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x800/1A1816/B69B78?text=SIN+SPOILERS';"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#111111]/85 via-[#111111]/15 to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between">
+              <span class="font-serif-editorial text-2xl font-medium tracking-wide text-[#EFE8DD]">03</span>
+              <span class="rounded-full border border-[#EFE8DD]/40 px-3 py-1 text-[0.65rem] uppercase tracking-[0.18em] text-[#EFE8DD] group-hover:bg-[#B69B78] group-hover:border-[#B69B78] group-hover:text-[#111111] transition-colors">
+                YouTube →
+              </span>
+            </div>
+          </div>
+          <div class="pt-4">
+            <h3 class="font-serif-editorial text-xl font-medium uppercase tracking-[0.06em] text-[#EFE8DD] group-hover:text-[#B69B78] transition-colors">
+              Sin Spoilers
+            </h3>
+            <p class="mt-1 text-[0.68rem] uppercase tracking-[0.18em] text-[#B69B78]/90">
+              YouTube • Ciencia &amp; Fit
+            </p>
+          </div>
+        </button>
+
+        <!-- 04: GIMNASIA RÍTMICA SIN CENSURA -->
+        <button type="button" onclick="openProjectModal('ritmica')" class="group text-left flex flex-col cursor-pointer focus:outline-none">
+          <div class="relative aspect-[3/4] w-full overflow-hidden border border-[#EFE8DD]/15 bg-[#1A1816] transition-colors duration-300 group-hover:border-[#B69B78]">
+            <img
+              src="WhatsApp Image 2026-12-20 at 7.15.31 PM.jpeg"
+              alt="Gimnasia Rítmica sin Censura"
+              class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x800/1A1816/B69B78?text=GIMNASIA+RITMICA';"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#111111]/85 via-[#111111]/15 to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between">
+              <span class="font-serif-editorial text-2xl font-medium tracking-wide text-[#EFE8DD]">04</span>
+              <span class="rounded-full border border-[#EFE8DD]/40 px-3 py-1 text-[0.65rem] uppercase tracking-[0.18em] text-[#EFE8DD] group-hover:bg-[#B69B78] group-hover:border-[#B69B78] group-hover:text-[#111111] transition-colors">
+                Instagram →
+              </span>
+            </div>
+          </div>
+          <div class="pt-4">
+            <h3 class="font-serif-editorial text-xl font-medium uppercase tracking-[0.06em] text-[#EFE8DD] group-hover:text-[#B69B78] transition-colors">
+              Gimnasia Rítmica sin Censura
+            </h3>
+            <p class="mt-1 text-[0.68rem] uppercase tracking-[0.18em] text-[#B69B78]/90">
+              Código • Todo lo que debes saber
+            </p>
+          </div>
+        </button>
+
+        <!-- 05: PRÓXIMAMENTE... -->
+        <div class="group text-left flex flex-col">
+          <div class="relative aspect-[3/4] w-full overflow-hidden border border-[#B69B78]/40 bg-[#1A1816]">
+            <img
+              src="WhatsApp Image 2026-12-20 at 3.15.36 PM (5).jpeg"
+              alt="Próximamente — Nuevo programa de entrenamiento"
+              class="w-full h-full object-cover object-center brightness-50"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x800/1A1816/B69B78?text=PROXIMAMENTE';"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#111111]/95 via-[#111111]/55 to-[#111111]/30"></div>
+            <div class="absolute inset-x-4 bottom-5 flex flex-col gap-3">
+              <span class="font-serif-editorial text-2xl font-medium tracking-wide text-[#B69B78]">05</span>
+              <a
+                href="https://wa.me/TU_NUMERO_WHATSAPP?text=Hola%20Betsabe%2C%20quiero%20preguntar%20por%20el%20pr%C3%B3ximo%20programa."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center rounded-full bg-[#B69B78] px-4 py-2.5 text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-[#111111] hover:bg-[#EFE8DD] transition-colors"
+              >
+                WhatsApp →
+              </a>
+            </div>
+          </div>
+          <div class="pt-4">
+            <h3 class="font-serif-editorial text-xl font-medium uppercase tracking-[0.06em] text-[#EFE8DD]">
+              Próximamente...
+            </h3>
+            <p class="mt-1 text-[0.68rem] uppercase tracking-[0.18em] text-[#B69B78]/90">
+              Pregunta por el programa
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SERVICIOS & PROCESO -->
+  <section id="servicios" class="w-full bg-[#EFE8DD] text-[#111111] py-20 sm:py-24 px-6 sm:px-10 lg:px-16">
+    <div class="max-w-[1280px] mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-start">
+
+        <div class="lg:col-span-4">
+          <h2 class="text-xs font-semibold uppercase tracking-[0.26em] text-[#9E825E] pb-4 mb-6 border-b border-[#111111]/15">
+            Servicios
+          </h2>
+          <ul class="space-y-6">
+            <li class="flex items-start gap-4">
+              <span class="mt-0.5 text-[#9E825E] shrink-0" aria-hidden="true">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h2m14 0h2M6 7v6m12-6v6M8 10h8" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-[#111111]">Entrenamiento Personalizado</h3>
+                <p class="mt-1 text-sm text-[#5C544B] leading-relaxed font-light">Sesiones diseñadas según tu nivel, objetivos y biomecánica.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="mt-0.5 text-[#9E825E] shrink-0" aria-hidden="true">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-18c3 2 5 5.5 5 9s-2 7-5 9m0-18C9 5 7 8.5 7 12s2 7 5 9" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-[#111111]">Nutrición Deportiva</h3>
+                <p class="mt-1 text-sm text-[#5C544B] leading-relaxed font-light">Estrategias alimenticias sostenibles para potenciar tu energía.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="mt-0.5 text-[#9E825E] shrink-0" aria-hidden="true">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <rect x="3" y="4" width="18" height="17" rx="2" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M16 2v4M8 2v4M3 10h18" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-[#111111]">Planificación &amp; Macrocycles</h3>
+                <p class="mt-1 text-sm text-[#5C544B] leading-relaxed font-light">Periodización inteligente para alcanzar tu pico de rendimiento.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="mt-0.5 text-[#9E825E] shrink-0" aria-hidden="true">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l4-4 4 4 5-6 5 5" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-[#111111]">Asesoría de Rendimiento</h3>
+                <p class="mt-1 text-sm text-[#5C544B] leading-relaxed font-light">Acompañamiento integral en hábitos, descanso y mentalidad.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-4 lg:border-l lg:border-[#111111]/12 lg:pl-8">
+          <h2 class="text-xs font-semibold uppercase tracking-[0.26em] text-[#9E825E] pb-4 mb-6 border-b border-[#111111]/15">
+            Mi Proceso
+          </h2>
+          <ol class="space-y-5">
+            <li class="flex items-baseline gap-5">
+              <span class="font-serif-editorial text-4xl font-medium text-[#9E825E] leading-none w-10 shrink-0">01</span>
+              <div>
+                <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-[#111111]">Evaluación</h3>
+                <p class="mt-1 text-sm text-[#5C544B] font-light">Análisis inicial de condición física, hábitos y metas.</p>
+              </div>
+            </li>
+            <li class="flex items-baseline gap-5">
+              <span class="font-serif-editorial text-4xl font-medium text-[#9E825E] leading-none w-10 shrink-0">02</span>
+              <div>
+                <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-[#111111]">Programación</h3>
+                <p class="mt-1 text-sm text-[#5C544B] font-light">Diseño estructurado de cargas, volumen y nutrición.</p>
+              </div>
+            </li>
+            <li class="flex items-baseline gap-5">
+              <span class="font-serif-editorial text-4xl font-medium text-[#9E825E] leading-none w-10 shrink-0">03</span>
+              <div>
+                <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-[#111111]">Ejecución</h3>
+                <p class="mt-1 text-sm text-[#5C544B] font-light">Entrenamiento guiado con técnica precisa y constancia.</p>
+              </div>
+            </li>
+            <li class="flex items-baseline gap-5">
+              <span class="font-serif-editorial text-4xl font-medium text-[#9E825E] leading-none w-10 shrink-0">04</span>
+              <div>
+                <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-[#111111]">Seguimiento</h3>
+                <p class="mt-1 text-sm text-[#5C544B] font-light">Ajustes continuos basados en progreso y datos reales.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="lg:col-span-4">
+          <div class="relative aspect-[4/5] w-full overflow-hidden border border-[#111111]/15 bg-[#1A1816] shadow-[0_18px_40px_rgba(17,17,17,0.12)]">
+            <img
+              src="WhatsApp Image 2026-12-20 at 3.15.36 PM (3).jpeg"
+              alt="Grabación de sesión de entrenamiento y rendimiento"
+              class="w-full h-full object-cover object-[50%_45%]"
+              onerror="this.onerror=null;this.src='https://placehold.co/640x800/24201C/EFE8DD?text=RECOVERY+%26+MINDSET';"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#111111]/95 via-[#111111]/45 to-transparent"></div>
+            <blockquote class="absolute bottom-6 left-6 right-6 text-[#EFE8DD]">
+              <p class="font-serif-editorial italic text-xl leading-snug">
+                “El verdadero rendimiento no es solo cuánto levantas, sino la constancia y estrategia con la que construyes cada hábito.”
+              </p>
+              <footer class="mt-3 text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-[#B69B78]">
+                — B.M.
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. FOOTER -->
+  <footer id="contacto" class="w-full bg-[#111111] text-[#EFE8DD] py-16 sm:py-20 px-6 sm:px-10 lg:px-16">
+    <div class="max-w-[1280px] mx-auto">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-[#EFE8DD]/15 items-start">
+
+        <div class="lg:col-span-4">
+          <p class="font-serif-editorial text-4xl sm:text-[2.6rem] font-normal uppercase leading-[1.02] tracking-[0.02em] text-[#EFE8DD]">
+            Creemos<br />Algo<br />Extraordinario
+          </p>
+          <span class="inline-block mt-4 text-[#B69B78] text-lg" aria-hidden="true">✦</span>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h3 class="text-[0.7rem] font-semibold uppercase tracking-[0.24em] text-[#B69B78] mb-4">Contacto</h3>
+          <p id="email-text" class="text-sm text-[#EFE8DD] font-light tracking-wide break-all">moralesbetnl@gmail.com</p>
+          <div class="mt-4 flex flex-wrap items-center gap-2">
+            <button
+              id="copy-btn"
+              type="button"
+              onclick="copyEmail()"
+              class="inline-flex items-center gap-2 rounded-full border border-[#B69B78]/60 px-4 py-1.5 text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-[#EFE8DD] hover:bg-[#B69B78] hover:text-[#111111] transition-colors cursor-pointer"
+            >
+              Copiar
+            </button>
+            <a
+              href="https://wa.me/TU_NUMERO_WHATSAPP?text=Hola%20Betsabe%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20preguntar%20por%20el%20programa."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 rounded-full bg-[#B69B78] px-4 py-1.5 text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-[#111111] hover:bg-[#EFE8DD] transition-colors"
+            >
+              WhatsApp →
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h3 class="text-[0.7rem] font-semibold uppercase tracking-[0.24em] text-[#B69B78] mb-4">Sígueme</h3>
+          <a
+            href="https://www.instagram.com/ml.betsabe?jplx=b2trd2t3Ym8xZHhy&utm_source=qr"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-full border border-[#EFE8DD]/25 px-5 py-2 text-xs uppercase tracking-[0.18em] text-[#EFE8DD] hover:border-[#B69B78] hover:text-[#B69B78] transition-colors"
+          >
+            Instagram →
+          </a>
+        </div>
+
+        <div class="lg:col-span-2 flex lg:justify-end items-center">
+          <span class="font-serif-editorial text-7xl sm:text-8xl font-normal leading-none tracking-[-0.06em] text-[#B69B78]/90 select-none">BM</span>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-[0.7rem] uppercase tracking-[0.18em] text-[#EFE8DD]/45">
+        <span>© 2026 Betsabe Morales</span>
+        <span>Sports Training &amp; Performance</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div
+    id="project-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center bg-[#111111]/80 backdrop-blur-sm p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    onclick="if (event.target === this) closeProjectModal();"
+  >
+    <div class="w-full max-w-lg bg-[#EFE8DD] text-[#111111] border border-[#B69B78]/50 shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-[#111111]/12">
+        <span id="modal-category" class="text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-[#9E825E]"></span>
+        <button type="button" onclick="closeProjectModal()" class="text-xs uppercase tracking-[0.18em] text-[#111111] hover:text-[#9E825E] cursor-pointer" aria-label="Cerrar ventana">
+          Cerrar ✕
+        </button>
+      </div>
+      <div class="aspect-[16/9] w-full overflow-hidden bg-[#1A1816]">
+        <img id="modal-image" src="" alt="" class="w-full h-full object-cover object-center" />
+      </div>
+      <div class="p-6 sm:p-8">
+        <h3 id="modal-title" class="font-serif-editorial text-3xl sm:text-4xl font-medium uppercase text-[#111111]"></h3>
+        <p id="modal-desc" class="mt-3 text-sm leading-relaxed text-[#5C544B] font-light"></p>
+        <div class="mt-6 pt-5 border-t border-[#111111]/12 flex items-center justify-between gap-4">
+          <button type="button" onclick="closeProjectModal()" class="text-xs font-medium uppercase tracking-[0.18em] text-[#5C544B] hover:text-[#111111] cursor-pointer">
+            Volver
+          </button>
+          <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" onclick="closeProjectModal();" class="rounded-full bg-[#111111] px-5 py-2.5 text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-[#EFE8DD] hover:bg-[#9E825E] transition-colors">
+            Ir al proyecto →
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 rounded-full border border-[#B69B78]/40 bg-[#111111] px-5 py-2.5 text-xs font-medium tracking-[0.06em] text-[#EFE8DD] shadow-xl whitespace-nowrap"
+  ></div>
+
+  <script>
+    const PROJECTS = {
+      rafabelle: {
+        title: 'Rafabelle Clinic',
+        category: 'Fitness • Wellness',
+        desc: 'Espacio integral de acondicionamiento, salud y coaching enfocado en resultados sostenibles.',
+        image: 'WhatsApp Image 2026-12-20 at 3.15.36 PM (1).jpeg',
+        fallback: 'https://placehold.co/800x450/1A1816/B69B78?text=RAFABELLE+CLINIC',
+        href: 'https://sites.google.com/view/rafabellefitnesswellness-clnic/full-page-embed'
+      },
+      reto30: {
+        title: 'Reto 30 Días',
+        category: 'Estilo de Vida • Hábitos',
+        desc: 'Programa estructurado de 30 días para consolidar disciplina, nutrición práctica y movimiento diario.',
+        image: 'WhatsApp Image 2026-12-20 at 3.15.36 PM (2).jpeg',
+        fallback: 'https://placehold.co/800x450/1A1816/B69B78?text=RETO+30+DIAS',
+        href: 'https://sites.google.com/view/reto30dias-estilo-de-vida/full-page-embed'
+      },
+      spoilers: {
+        title: 'Sin Spoilers',
+        category: 'YouTube • Ciencia & Fit',
+        desc: 'Canal de YouTube con análisis directos, entrenamiento sin rodeos y contenido aplicado al rendimiento.',
+        image: 'WhatsApp Image 2026-12-20 at 3.15.36 PM (4).jpeg',
+        fallback: 'https://placehold.co/800x450/1A1816/B69B78?text=SIN+SPOILERS',
+        href: 'https://www.youtube.com/@SinSpoilers-fit'
+      },
+      ritmica: {
+        title: 'Gimnasia Rítmica sin Censura',
+        category: 'Código • Todo lo que debes saber',
+        desc: 'Todo lo que debes saber del código, exigencia real, técnica y procesos detrás de la gimnasia rítmica.',
+        image: 'WhatsApp Image 2026-12-20 at 7.15.31 PM.jpeg',
+        fallback: 'https://placehold.co/800x450/1A1816/B69B78?text=GIMNASIA+RITMICA',
+        href: 'https://www.instagram.com/_rhythm_bet_?evlk=ZWw3cXk3ejgzNWJx&utm_source=qr'
+      }
+    };
+
+    let toastTimer = null;
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.remove('hidden', 'toast-enter');
+      void toast.offsetWidth;
+      toast.classList.add('toast-enter');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2400);
+    }
+
+    function setCopyFeedback(btn, prevText) {
+      btn.textContent = '¡Copiado!';
+      showToast('Correo copiado al portapapeles');
+      setTimeout(() => {
+        btn.textContent = prevText;
+      }, 1600);
+    }
+
+    function copyEmail() {
+      const email = document.getElementById('email-text').textContent.trim();
+      const btn = document.getElementById('copy-btn');
+      const prevText = btn.textContent;
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(email)
+          .then(() => setCopyFeedback(btn, prevText))
+          .catch(() => fallbackCopy(email, btn, prevText));
+        return;
+      }
+
+      fallbackCopy(email, btn, prevText);
+    }
+
+    function fallbackCopy(email, btn, prevText) {
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = email;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'absolute';
+        tempInput.style.left = '-9999px';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        const ok = document.execCommand('copy');
+        document.body.removeChild(tempInput);
+
+        if (ok) {
+          setCopyFeedback(btn, prevText);
+        } else {
+          showToast('No se pudo copiar el correo');
+        }
+      } catch (err) {
+        showToast('No se pudo copiar el correo');
+      }
+    }
+
+    function openProjectModal(key) {
+      const project = PROJECTS[key];
+      if (!project) return;
+
+      const modal = document.getElementById('project-modal');
+      const img = document.getElementById('modal-image');
+
+      document.getElementById('modal-category').textContent = project.category;
+      document.getElementById('modal-title').textContent = project.title;
+      document.getElementById('modal-desc').textContent = project.desc;
+      document.getElementById('modal-link').href = project.href;
+
+      img.onerror = function () {
+        this.onerror = null;
+        this.src = project.fallback;
+      };
+      img.src = project.image;
+      img.alt = project.title;
+
+      modal.classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeProjectModal() {
+      const modal = document.getElementById('project-modal');
+      modal.classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        const modal = document.getElementById('project-modal');
+        if (!modal.classList.contains('hidden')) {
+          closeProjectModal();
+        }
+      }
+    });
+  </script>
+</body>
+</html>
